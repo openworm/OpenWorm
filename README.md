@@ -113,3 +113,7 @@ You'll be able to interact with the container as before.
 To find out more about OpenWorm, please see the documentation at [http://docs.openworm.org](http://docs.openworm.org) or [get in contact](https://openworm.org/contacts.html).
 
 This repository also contains project-wide tracking via high-level [issues](https://github.com/openworm/OpenWorm/issues) and [milestones](https://github.com/openworm/OpenWorm/milestones).
+
+## Related MCP resources
+
+- [UniProt Protein Biology MCP](https://mcpstamp.com/free-servers/uniprot-protein-biology-mcp/) lets computational biology agents look up live UniProtKB protein sequences and annotations with zero API key setup.
